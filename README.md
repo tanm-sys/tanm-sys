@@ -8,16 +8,15 @@ Final-year B.Tech student in Electronics and Computer Engineering at Walchand In
 
 I review source code and report security issues through Google’s Vulnerability Reward Program and HackerOne. I also study what checks on an LLM’s final answer can miss, including changes in response time.
 
-### 02 / Selected work
+### 02 / Final-year project
 
-**01　Query-adaptive retrieval for RAG**  
-My capstone team tests when retrieving more passages improves an answer and when it just adds time and cost.
+**Continuous Actor-Critic Optimization of Query-Adaptive Retrieval Parameters in RAG**  
+My team is building a RAG system that decides how many passages to retrieve for each question. We compare adaptive retrieval with a fixed number of passages and measure answer quality, retrieval cost, and response time.
 
-**02　The Trace Is Not the State**  
+### 03 / Other research
+
+**The Trace Is Not the State**  
 An interpretability project on whether a model’s written reasoning reflects the internal signals that drive its answer.
-
-**03　[AIT Deepfake Detection](https://github.com/Anonymous181912/AIT/pull/2)**  
-Contributed PyTorch classifier, training, and evaluation code to the open-source project.
 
 ---
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-labelledby="title desc">
+  <title id="title">Tanmay Patil</title>
+  <desc id="desc">Application security and AI research. An editorial cover in black, ivory and vermilion.</desc>
+  <path fill="#F5F3ED" d="M0 0h1200v376H0z"/>
+  <path fill="none" stroke="#151515" stroke-width="2" d="M48 86h1104M48 314h1104M874 86v228"/>
+  <g fill="#151515" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+    <g font-size="22" font-weight="700" letter-spacing="3">
+      <text x="48" y="61">INDEPENDENT RESEARCH</text>
+      <text x="1152" y="61" text-anchor="end">INDEX / 01</text>
+    </g>
+    <text x="44" y="226" font-size="115" font-weight="700" letter-spacing="-7">Tanmay Patil</text>
+    <text x="50" y="273" font-size="28" font-weight="500">Application security / AI research</text>
+    <g font-size="20" font-weight="700" letter-spacing="2">
+      <text x="48" y="351">WIT SOLAPUR</text>
+      <text x="1152" y="351" text-anchor="end">INDIA / 2027</text>
+    </g>
+  </g>
+  <g transform="translate(930 116)">
+    <path fill="none" stroke="#CAC4B9" stroke-width="1.5" d="M0 0h168v168H0zM0 56h168M0 112h168M56 0v168M112 0v168"/>
+    <path fill="#D43322" d="M0 0h112v32H72v80H40V32H0zM112 56h56v56h-32V88h-24zM112 136h56v32h-56z"/>
+  </g>
+</svg>

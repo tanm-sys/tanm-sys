@@ -1,10 +1,14 @@
 # Hi, I'm Tanmay
 
-**Security researcher · systems builder · open-source contributor**
+**security engineer · dfir / blue team · tooling author**
 
-- 130+ merged pull requests across open-source projects
-- Active maintainer and contributor
-- Focus: offensive security, DFIR, distributed systems, malware analysis
+- 18+ HTB Sherlocks owned, including Insane-tier investigations
+- i write the tools i kept wishing existed mid-investigation — see [dfirkit](https://github.com/tanm-sys/dfirkit)
+- site + writing: [tanm-sys.github.io](https://tanm-sys.github.io)
+
+## Focus
+
+forensics · incident response · linux & windows internals · python tooling
 
 ## Stats
 
@@ -21,4 +25,4 @@
 ![Trophies](https://github-profile-trophy.vercel.app/?username=tanm-sys&theme=darkhub&column=7&no-frame=true)
 
 ---
-*proud open-source nerd*
+*curious, stubborn, caffeine-adjacent*
